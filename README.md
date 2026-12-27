@@ -1,16 +1,21 @@
-## Hi there 👋
+# 🟩 Wake up, network…
 
-<!--
-**creatoralph/creatoralph** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> `> connection established`  
+> `> user: creatoralph`  
+> `> status: seeing the code behind the network`
 
-Here are some ideas to get you started:
+I’m **Ralph**, a network builder. Where others see blinking lights, I read the signals: latency, packets and access.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🕶️ Programs I’ve written
+- **NetPulse** (coming soon): watches ping and latency in PowerShell, so you spot trouble early
+- **Gatekeeper** (coming soon): my custom captive portal for pfSense, controlling who enters your network
+
+## 💾 Skills loaded
+`Networking` `pfSense` `PowerShell` `Captive Portals`
+
+## 🐇 Follow the green light
+Working **worldwide, remotely**: portal setup, customization and network tools.
+
+📩 **Enter here:** ralphparungao.journey@gmail.com
+
+`> the choice is yours_`
