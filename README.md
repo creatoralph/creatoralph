@@ -7,7 +7,7 @@
 I’m **Ralph**, a network builder. Where others see blinking lights, I read the signals: latency, packets and access.
 
 ## 🕶️ Programs I’ve written
-- **NetPulse** (coming soon): watches ping and latency in PowerShell, so you spot trouble early
+- **NetPulse** (coming soon): watches your network path on Windows, so you spot trouble early
 - **Gatekeeper** (coming soon): my custom captive portal for pfSense, controlling who enters your network
 
 ## 💾 Skills loaded
