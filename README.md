@@ -4,17 +4,17 @@
 > `> user: creatoralph`  
 > `> status: seeing the code behind the network`
 
-I’m **Ralph**, a network builder. Where others see blinking lights, I read the signals: latency, packets and access.
+I’m **Ralph**, a technology builder working across network tools, captive portals, and web experiences. I turn practical ideas into useful software and interactive demos.
 
-## 🕶️ Programs I’ve written
-- **[NetPulse](https://github.com/creatoralph/NetPulse)**: watches your network path on Windows, so you spot trouble early. [Download v3.0.0](https://github.com/creatoralph/NetPulse/releases/latest)
-- **[Gatekeeper](https://github.com/creatoralph/matrix-captive-portal-demo)**: a Matrix-inspired captive portal demo and pfSense template. [Live demo](https://matrix-captive-portal-demo.vercel.app/)
+## 🛠️ Featured work
+- **[NetPulse](https://github.com/creatoralph/NetPulse)**: Windows network health and diagnostics console. [Download v4.9.1](https://github.com/creatoralph/NetPulse/releases/latest)
+- **[Gatekeeper](https://github.com/creatoralph/matrix-captive-portal-demo)**: Matrix-inspired captive portal demo and pfSense templates (preview only). [Live demo](https://matrix-captive-portal-demo.vercel.app/).<br>• **[Nightshift Storefront](https://github.com/creatoralph/nightshift-storefront)**: fictional React + Vite storefront (no real products or transactions). [Live demo](https://nightshift-storefront-smoky.vercel.app/).
 
-## 💾 Skills loaded
-`Networking` `pfSense` `PowerShell` `Captive Portals`
+## 🧭 Focus areas
+`Networking` `pfSense` `PowerShell` `React` `Vite` `Captive portals`
 
-## 🐇 Follow the green light
-Working **worldwide, remotely**: portal setup, customization and network tools.
+## 🤝 Work together
+Available worldwide for remote work in network setup, captive-portal customization, and software projects.
 
 📩 **Enter here:** ralphparungao.journey@gmail.com
 
