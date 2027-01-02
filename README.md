@@ -11,9 +11,12 @@ I’m **Ralph**, a technology builder working across network tools, captive port
 ## 🛠️ Featured Repositories
 
 - **[Matrix Captive Portal Demo](https://github.com/creatoralph/matrix-captive-portal-demo)**  
-  *Cyberpunk-inspired public Wi-Fi captive portal* with custom HTML templates, installation guides, and support service. ([Live Demo](https://matrix-captive-portal-demo.vercel.app/))
+  *Cyberpunk-inspired public Wi-Fi captive portal* with custom HTML templates, installation guides, and support service.
+  ([Live Demo](https://matrix-captive-portal-demo.vercel.app/))
+  
 - **[Nightshift Storefront](https://github.com/creatoralph/nightshift-storefront)**  
-  *Fictional UI showcase* built with React and Vite, featuring sleek aesthetics and smooth component architecture. ([Live Demo](https://nightshift-storefront-smoky.vercel.app/))
+  *Fictional UI showcase* built with React and Vite, featuring sleek aesthetics and smooth component architecture.
+  ([Live Demo](https://nightshift-storefront-smoky.vercel.app/))
 
 ---
 
